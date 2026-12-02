@@ -3,13 +3,13 @@ import os
 # ==========================================
 # BOT & MONGODB CONFIGURATION
 # ==========================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9184480205:AAH9-8R8eQaqteAvj5MMT3BXoBL3k4Dcy1E")
-BOT_USERNAME = os.getenv("BOT_USERNAME", "@tns_autodm_bot")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9004585789:AAHHusdcyKHFMvtTx-xjzW8zUUqQIIS7s6s")
+BOT_USERNAME = os.getenv("BOT_USERNAME", "@Botapnahebot")
 ADMINS = [a for a in ["1541577254", ""] if a]
 
 # MongoDB Connection
 MONGO_URI = os.getenv("MONGO_URI", "mongodb+srv://monjitbora161_db_user:tonny%40123@tonny.rc1s0tu.mongodb.net/tonny?retryWrites=true&w=majority&appName=tonny")
-DB_NAME = os.getenv("DB_NAME", "richbhai_db")
+DB_NAME = os.getenv("DB_NAME", "aaryan_db")
 
 DEFAULT_IMAGE = "https://t.me/NEXm2m/824"
 DEFAULT_VERIFICATION_MSG = "✅ <b>Verification Successful!</b>\n\nYou have successfully joined all channels.\n\n<b>Access Granted!</b>"
